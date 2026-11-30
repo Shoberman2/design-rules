@@ -41,6 +41,7 @@ Never ship any of these. Check for them before calling anything done.
 - **Numbered steps or labels:** no `01 / 02 / 03`, no "Step 1", no numbered section markers, no listed steps. Show a workflow as a flowing diagram instead.
 - **Eyebrows / kickers:** no small tag or label above a headline, no "THE PROBLEM" uppercase line, no "New" or "Live now" chip in the hero.
 - **Pill tags and badges** as content: categories, features and types are just words, not chips.
+- **Too many pills** (Spencer, 2026-11-22: "try to limit pill tags"). A pill shape is for a button or for the one pick-one control on a screen, nothing else. Never a pill on every row of a list (a repeated row action is a quiet text button, or lives in the row's "more" popup), never a row of option chips (choices are tiles or rows with a check), never a pill to show a state, a count or a type. If a screen shows more than three pills besides its one segmented control, cut some.
 - **Lines as separators:** no horizontal rules, `<hr>`, `border-top`/`border-bottom` dividers between sections, list rows, FAQ items or footer columns. Separate with space, size and weight.
 - **Boxy layouts:** no equal card grids, no 3-column icon feature grid, no icons in colored circles, no wrapping everything in `rounded + border + padding`. Boxes are a last resort.
 - **Arrows or icons inside buttons.** Buttons are words only. No `→`, no chevrons, no arrow chips, on any button or CTA link.
@@ -289,6 +290,7 @@ Run this on every page before saying done:
 
 - [ ] New site: sector research done (4–6 verified leaders, findings path, adopt/avoid); no cloned competitor UI or invented rankings. Other firms' or companies' rankings and credentials are research inputs only and are never presented as the client's own. Proof or recognition sections are left out entirely until there is real, attributable proof.
 - [ ] Every control on the page does something the user can see and cares about; nothing left over from a removed feature.
+- [ ] Pills are limited: only buttons and the one pick-one control; no pill per list row, no option chips, no state or count pills.
 - [ ] Zero items from the section 1 ban list (search for `01`, `—`, `→`, `<hr`, `border-top`, `border-bottom`, `<em`, `italic`, purple hues, emoji).
 - [ ] No statement, feature or theme appears twice on the page.
 - [ ] White background by default, also on a device in dark mode; sign-in and item screens follow 5e.
