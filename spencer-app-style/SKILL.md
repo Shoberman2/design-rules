@@ -31,6 +31,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 - **Fewest fields possible.** Sign-up is email + password (add name or birthday only when the product truly needs it, e.g. age-gated). Google/Apple sign-in above email. No extra profile questions at sign-up.
 - **Onboarding is a conversation with the character.** One question at a time; the user types or taps a quick answer (Yes / No, or 2–4 choices). Tap-only where possible, 5 steps max.
 - Ask each personal preference once here (style goals, allergy profile, voice on/off, price range), then never ask again; it's editable in the settings sheet.
+- **Type it once, saved everywhere** (Spencer, 2026-12-05: "It should all be something that saves."). Onboarding and profile answers (name, phone, website, LinkedIn, preferences) save to the person's account and show up filled in on the website, the app and the desktop app. Never ask for them again on another platform.
 - Every step is skippable only if the app works without it. No "Skip this step" buttons on core steps; offer a better action instead ("Show me another").
 
 ## 3. The character (assistant)
@@ -43,6 +44,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 ## 4. Chat UI
 
 - The chat bar looks natural and quiet: one text field, a send pill, at most one `+` for attachments/scan. No voice button unless the user turned voice on in onboarding.
+- **The chat bar is the best-made thing on the screen** (Spencer, 2026-12-05: "Make the chat bar way easier to read and use."). It is easy to read (16px+ text, strong contrast) and easy to use, moves smoothly as it grows with the text and as a message sends, and looks like the website's chat bar. Quiet means few controls, never plain.
 - Messages are readable and consistent: 16px+ text, comfortable bubble width, nothing flattened, squished or out of proportion, the same layout every time.
 - Links inside replies are plain text. Tapping one opens that exact item (job, strain, product), with similar items listed below it. Primary action on that item first (e.g. Apply), secondary after.
 - Rich results (cards for jobs, products, places) use one standard card format everywhere in the chat.
@@ -120,9 +122,9 @@ All of the spencer-web-style checklist that applies, plus:
 
 - [ ] Fewest screens; every tab/page clearly useful; nav choice (chat-only vs tabs) justified by the concept.
 - [ ] Settings and profile are sheets; no marketing landing page in the app.
-- [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max.
+- [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max; answers save to the account and show up on every platform.
 - [ ] Named character present; app icon is the mascot with no added background.
-- [ ] Chat bar quiet; messages consistent and unsquished; links open the exact item.
+- [ ] Chat bar quiet but polished: easy to read, smooth, and like the website's; messages consistent and unsquished; links open the exact item.
 - [ ] Every tap has instant visual (and haptic) feedback; loading shows checkmarked steps once.
 - [ ] One primary action per screen; no unneeded options.
 - [ ] Images correctly sized, accurate, realistic; nothing repeated in feeds/recommendations.

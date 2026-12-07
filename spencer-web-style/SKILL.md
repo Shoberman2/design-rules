@@ -213,7 +213,7 @@ Two screens look the same in every product. Build them this way unless the proje
 
 ## 7. Motion and loading
 
-Smooth like a high-quality app, never showy.
+Smooth like a high-quality app, and rich where it explains.
 
 ```css
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s cubic-bezier(.2,.6,.2,1), transform .7s cubic-bezier(.2,.6,.2,1); }
@@ -222,6 +222,7 @@ Smooth like a high-quality app, never showy.
 ```
 
 - Fade-up on scroll, 1–2px hover lifts, 150–250ms UI transitions, ease-out in. Nothing loops or bounces.
+- **Animate to explain** (Spencer, 2026-11-18: "Utilize animations and transitions."). Each key concept or feature gets one high-quality animation or transition that shows it working (pages that turn as you scroll, a product screen that fills in as it would in use), not only a fade-up. It plays on scroll or a tap, never loops or bounces, and the site still works as a normal website with its nav and sections. With reduced motion it is a still version that says the same thing. The gimmick-motion ban in section 1 still holds.
 - **Loading shows progress:** the loading state appears the instant something is clicked (no dead pause), shows what's happening as short steps that get checkmarks as they finish, sits next to the thing it's loading, and appears once (never duplicated). Use skeletons for content, not spinners.
 
 ## 8. Imagery and visuals
@@ -261,6 +262,13 @@ Spencer, on SparkTech mockups: keep the images and videos in the new version; it
 - **Don't guess names.** Don't caption staff photos with names unless the name is confirmed, so no one is misidentified.
 - **Pre-ship for redesigns and mockups:** every image loads; no text runs edge to edge (keep at least 20px side padding on mobile); real services, hours, phone and address are kept.
 
+### 8c. Every business gets its own design (2026-12-02, SparkTech)
+
+Spencer, on SparkTech client previews: "I want unique designs like this for all different types of businesses." and "Get details on the business, do it for every business."
+
+- **Research the business itself first.** Before designing a client preview or redesign, gather from its own site and public listings what it sells and is known for, its signature items, its story, its hours, address and phone. This comes on top of the sector research in section 0.
+- **One concept per business, built from those details.** An antique bookstore becomes a high quality library. Client previews never share a template or layout.
+
 ## 9. Brand assets and the live assistant
 
 - **Logos, favicons, app icons and mascots are transparent and tightly cropped.** No white or black square, no padding ring, no colored circle, no whitespace around them, anywhere (favicon, nav, footer, share image, chat bubble).
@@ -273,6 +281,8 @@ Spencer, on SparkTech mockups: keep the images and videos in the new version; it
 ## 10. One look across the whole product
 
 The logged-in app, every interior page and the landing page share the same tokens, fonts, buttons, inputs and spacing. When adding or restyling an app page, match the landing page exactly. Same colors everywhere (audit for stray hues after any change), same font everywhere, every button from the one button component.
+
+**Same product everywhere** (Spencer, 2026-12-04: "The design and workflow designs need to be exact to the website."). When a product runs in more than one place (the website, a desktop app, an Unqork build, a mirror site), each one matches the website screen for screen: the same nav at the same font size, the same pages, pop-ups and workflows. A difference between them is a bug. Phone apps still use native sheets and tab bars (`spencer-app-style` section 1).
 
 ## 11. How to work with Spencer on design
 
@@ -308,9 +318,11 @@ Run this on every page before saying done:
 - [ ] Sections separated by space, not lines or boxes.
 - [ ] Every visual is real, explains something, and device frames look real.
 - [ ] Client redesign or mockup (8b): the business's own photos and videos are kept and upgraded; the page does not look bare and looks clearly better than the original; no invented photos of the business, staff or work; every image loads; at least 20px side padding on mobile; real services, hours, phone and address are kept. Flag the brief if there are under about 4 usable photos.
+- [ ] Client preview or redesign (8c): the business itself was researched first, and the design is its own concept, not a shared template.
 - [ ] Logos, favicon and mascot have no background or padding.
 - [ ] Bottom-right assistant is a round face only and actually answers questions about the product.
 - [ ] Loading states appear instantly, show checkmarked steps, appear once.
-- [ ] App pages match the landing page's tokens, fonts and buttons.
+- [ ] Each key concept or feature has a high-quality animation that shows it working (on scroll or tap, no loops), with a still version under reduced motion.
+- [ ] App pages match the landing page's tokens, fonts and buttons; every other version of the product (desktop app, Unqork build, mirror site) matches the website screen for screen.
 - [ ] Copy is the fewest words that still say it clearly; examples use the real brand.
 - [ ] Screenshotted at 390px and 1440px: no overlap, crowding, off-center or edge-hugging elements; reduced motion works.
