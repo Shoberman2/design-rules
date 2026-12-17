@@ -9,6 +9,8 @@ description: Spencer's house design standard for every website, landing page, we
 
 One standard, every site. A new product should look like it belongs next to UTern and Validate without anyone being told. When a gstack design skill or any other design default disagrees with this file, this file wins. A project's own DESIGN.md wins over this file only where it explicitly says so.
 
+**Keep every design as simple to understand and use as possible.** A first-time visitor should know what the page does and what to do next without a walkthrough. Use familiar words. Give the main action the most space. Keep secondary tools easy to find when needed. Preserve accessibility, required disclosures and existing capabilities.
+
 **The feel in one line:** mostly white, near-black ink, one clean sans, huge tight centered headlines, pill buttons, lots of space, almost no words, nothing that looks AI-made. Always a great nav, clear calls to action, a live assistant in the corner, and an in-depth footer linking to real pages.
 
 Spencer judges by one question: *does this look like a polished, mainstream, Apple/Linear-grade product site, or does it look generic and AI-generated?*
@@ -298,6 +300,7 @@ The logged-in app, every interior page and the landing page share the same token
 
 Run this on every page before saying done:
 
+- [ ] A first-time visitor can identify the next action and complete it without a walkthrough.
 - [ ] New site: sector research done (4–6 verified leaders, findings path, adopt/avoid); no cloned competitor UI or invented rankings. Other firms' or companies' rankings and credentials are research inputs only and are never presented as the client's own. Proof or recognition sections are left out entirely until there is real, attributable proof.
 - [ ] Every control on the page does something the user can see and cares about; nothing left over from a removed feature.
 - [ ] Pills are limited: only buttons and the one pick-one control; no pill per list row, no option chips, no state or count pills.

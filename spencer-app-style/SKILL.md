@@ -9,6 +9,8 @@ description: Spencer's house design standard for every app Spencer builds (iOS/S
 
 **Load `spencer-web-style` first. Every rule there applies to apps too** (bans, color, type, pills, Title Case, 16px minimum, no lines as separators, no arrows in buttons, transparent logos, assistant, consistency, preview-first, check-before-showing). This file adds the app-specific rules and wins where the two differ (notably: apps also offer a dark mode, which the person turns on).
 
+**Make each screen as simple to understand and use as possible.** Ask one clear question at a time. Accept extra details the person gives freely. Keep the answer and its action together. Let people review or correct earlier answers without making them read a second version of what they are typing.
+
 **The feel in one line:** a polished, native-feeling app with the website's brand: as few screens as possible, a named character to talk to, one clear action per screen, instant feedback on every tap, and a dark mode that looks as good as light when someone turns it on.
 
 Quality bar, in Spencer's words: *"like Triumph or any other app that's been designed and looks really good."*
@@ -120,6 +122,7 @@ Professional and minimal. Pipelines (candidates, tips, orders) use a board with 
 
 All of the spencer-web-style checklist that applies, plus:
 
+- [ ] The first screen works without an example. A person can answer, correct a mistake and continue without instructions.
 - [ ] Fewest screens; every tab/page clearly useful; nav choice (chat-only vs tabs) justified by the concept.
 - [ ] Settings and profile are sheets; no marketing landing page in the app.
 - [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max; answers save to the account and show up on every platform.
