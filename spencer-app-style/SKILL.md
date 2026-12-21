@@ -25,7 +25,9 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
   - Content/social apps (Budtender): a tab bar of 3–5 tabs, each earning its place, in a locked order (e.g. Feed, Strains, My list, Search, Profile).
   - Never more than 5 tabs. Tab labels are plain words with outline icons.
 - **Settings and profile open as a sheet** (pop-up over the current screen), never a separate full page. Sheets over stacked pages everywhere.
-- **No marketing landing page inside an app.** The app opens to sign-in (or onboarding), then straight into the product.
+- **Never state the obvious** (Spencer, 2026-12-21). Let the controls and labels do their job. For example, go straight from sign-in providers to the email field. Keep accessibility labels, requirements, disclosures and useful recovery steps.
+- **Sign in or sign up first** (Spencer, 2026-12-21). The public website can have a landing page. The app never does. On a signed-out launch, show the actual authentication form with both sign-in and sign-up available immediately. Keep onboarding, previews, sample data, navigation and product screens behind authentication. No guest or skip path. This applies to native and web apps.
+- Restore a valid session directly into the product. While checking a saved session, keep product content hidden. If the check fails offline, offer retry or sign-in. Sign-out and expired sessions return to authentication. A deep link must pass the same check before showing its destination.
 - **App-native feel, website brand.** Same colors, font, mascot and voice as the website, but native patterns: sheets, tab bars, swipe gestures, pull to refresh, haptics, system share sheet. It should not look like the website squeezed onto a phone.
 
 ## 2. Onboarding and sign-up
@@ -123,8 +125,10 @@ Professional and minimal. Pipelines (candidates, tips, orders) use a board with 
 All of the spencer-web-style checklist that applies, plus:
 
 - [ ] The first screen works without an example. A person can answer, correct a mistake and continue without instructions.
+- [ ] Remove any line that simply narrates the screen. Check both sign-in and sign-up forms for redundant captions.
 - [ ] Fewest screens; every tab/page clearly useful; nav choice (chat-only vs tabs) justified by the concept.
-- [ ] Settings and profile are sheets; no marketing landing page in the app.
+- [ ] Settings and profile are sheets.
+- [ ] Test a fresh install, sign-out, expired credentials and a signed-out deep link. Sign in and Sign up come first without a flash of product content, landing page, guest preview or tabs. A valid session goes straight into the app.
 - [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max; answers save to the account and show up on every platform.
 - [ ] Named character present; app icon is the mascot with no added background.
 - [ ] Chat bar quiet but polished: easy to read, smooth, and like the website's; messages consistent and unsquished; links open the exact item.

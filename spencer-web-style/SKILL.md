@@ -56,6 +56,7 @@ Never ship any of these. Check for them before calling anything done.
 - **Orphaned controls.** When the surface that gave a control its meaning is removed, remove the control and its code in the same change. Removing a popup means removing the setting that only existed because of the popup. Search for what depended on it before calling the removal done.
 - **Fake content:** invented stats, testimonials, logos, user counts, placeholder grey bars, generic AI maps or illustrations, "Acme Corp" examples.
 - **Em dashes** (`—`) anywhere in copy. Use a comma, colon, period or middle dot `·`.
+- **Never state the obvious.** Cut copy that tells people what a visible label, control or layout already makes clear. Keep accessible labels, requirements, disclosures, consequences and guidance that helps someone recover from an error.
 - **Repetition:** a statement, feature, or the *theme* of a statement must never appear twice on a page, even reworded. If two sections make the same point, cut one.
 
 ## 2. Color
@@ -144,7 +145,7 @@ The landing page is **marketing only**: it explains the product and gets people 
 Marketing rules:
 - Never show signed-in state on the landing page: no "Sign out", no account menu, no app-only features in the nav. Visiting the landing page never feels logged in.
 - Audience-specific or deep content gets **its own page** ("For Businesses", "How It Works", "Pricing", "For Schools"), not crammed onto the homepage.
-- An app (iOS or web app) never contains a marketing landing page; it opens to sign-in or the product.
+- Keep the public website and app entry separate. The app never contains a landing page. Signed-out users see sign-in and sign-up before any preview, onboarding, navigation or product content. Only a valid session opens the product directly. See the app rules, section 1.
 - **Developer features get a "For Developers" page** (2026-11-17). An API, an MCP server, SDKs, open data and anything else built for developers or AI agents is explained on one "For developers" page, linked by that name in the nav and footer. It never gets a section on the landing page, which explains only the features an everyday reader uses.
 
 ### 5a. Nav: always good, always easy
@@ -187,10 +188,10 @@ Two screens look the same in every product. Build them this way unless the proje
 
 **Sign in and sign up ("Open Page", 2026-11-07).**
 - No card and no box around the form. No Sign in / Sign up tab toggle.
-- Centered column, about 380px wide: the mascot face (no background), a Title Case heading ("Welcome Back"), one short line under it.
-- "Continue with Google" (and Apple when the product has it) first, as a soft-filled pill. Then "or with email" as plain small text, never between divider lines.
+- On the web, center a column about 380px wide with the mascot face (no background) and a Title Case heading. Native apps can left-align the wordmark and heading, with the alternate account action at the top right. Add supporting text only when it gives people information they need.
+- "Continue with Google" (and Apple when the product has it) first, as a soft-filled pill. Follow directly with the labeled email fields. Skip the caption and divider.
 - Each field has a small label above it, a soft fill (`--surface-dim`), no border, 16px radius, at least 52px tall, and a focus ring in the accent.
-- One primary pill with words only ("Sign in", "Create account"). Under it, plain text links: "Forgot password?" and "New here? Sign up" or "Have an account? Sign in".
+- One primary pill with words only ("Sign in", "Create account"). Use direct links such as "Forgot password?", "Sign up" and "Sign in".
 
 **An opportunity, listing or item ("Facts First", 2026-11-07).** The same layout for every type (internship, part time, new grad, fellowship, research, a product, a place):
 - Header: logo, title, the company or owner, then share and close.
@@ -305,6 +306,7 @@ Run this on every page before saying done:
 - [ ] Every control on the page does something the user can see and cares about; nothing left over from a removed feature.
 - [ ] Pills are limited: only buttons and the one pick-one control; no pill per list row, no option chips, no state or count pills.
 - [ ] Zero items from the section 1 ban list (search for `01`, `—`, `→`, `<hr`, `border-top`, `border-bottom`, `<em`, `italic`, purple hues, emoji).
+- [ ] Every sentence adds information beyond what the controls, labels and layout already show.
 - [ ] No statement, feature or theme appears twice on the page.
 - [ ] White background by default, also on a device in dark mode; sign-in and item screens follow 5e.
 - [ ] Mostly white; at most one accent; at most one dark band; signature hero background in place.
