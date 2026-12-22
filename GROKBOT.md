@@ -33,8 +33,9 @@ You maintain Spencer's design rules. Read [`ABOUT.md`](ABOUT.md) first for who S
 
 A T3 Code scheduled task runs this every Monday at 9:00 on Spencer's Mac.
 
-- **Steps 1 to 4:** Grok 4.7 works from the digest. When Grok is unavailable (usage limit), Claude does those steps and says so.
+- **Steps 1 to 4:** the newest Claude Opus finds the themes from the digest.
+- **Before step 5:** the top GPT model checks the themes. When GPT is unavailable (usage limit), the card says so.
 - **Step 5:** the message is a T3 card with one checkbox per theme.
 - **Step 6:** the task applies only the ticked themes, then commits and pushes.
 
-Digests stay on the Mac (`feedback/*.md` is gitignored) and go only to the model doing the review.
+Digests stay on the Mac (`feedback/*.md` is gitignored) and go only to the two models doing the review.
