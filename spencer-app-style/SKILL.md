@@ -33,7 +33,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 ## 2. Onboarding and sign-up
 
 - **Fewest fields possible.** Sign-up is email + password (add name or birthday only when the product truly needs it, e.g. age-gated). Google/Apple sign-in above email. No extra profile questions at sign-up.
-- **Onboarding is a conversation with the character.** One question at a time; the user types or taps a quick answer (Yes / No, or 2–4 choices). Tap-only where possible, 5 steps max.
+- **Onboarding is a conversation with the character.** One question at a time; the person picks or types a quick answer (Yes / No, or 2–4 choices) and it becomes their reply (see section 4). 5 steps max.
 - Ask each personal preference once here (style goals, allergy profile, voice on/off, price range), then never ask again; it's editable in the settings sheet.
 - **Type it once, saved everywhere** (Spencer, 2026-12-05: "It should all be something that saves."). Onboarding and profile answers (name, phone, website, LinkedIn, preferences) save to the person's account and show up filled in on the website, the app and the desktop app. Never ask for them again on another platform.
 - Every step is skippable only if the app works without it. No "Skip this step" buttons on core steps; offer a better action instead ("Show me another").
@@ -52,7 +52,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 - Messages are readable and consistent: 16px+ text, comfortable bubble width, nothing flattened, squished or out of proportion, the same layout every time.
 - Links inside replies are plain text. Tapping one opens that exact item (job, strain, product), with similar items listed below it. Primary action on that item first (e.g. Apply), secondary after.
 - Rich results (cards for jobs, products, places) use one standard card format everywhere in the chat.
-- Starter prompts on an empty chat are short plain text buttons, not pill tags.
+- **Chat choices are replies** (Spencer, 2026-12-17: "Have that just be options that the user can respond with in the chat, as Claude gives options"). Choices in a chat, starter prompts included, are clear answers the person can pick or type, the way Claude offers options, and the pick becomes their reply. Never a loose row of buttons that reads like text, and never pill tags.
 - Loading lives inline next to the message: the character's own loading animation plus short steps that get checkmarks, shown once.
 
 ## 5. Feel, motion and feedback
@@ -130,8 +130,10 @@ All of the spencer-web-style checklist that applies, plus:
 - [ ] Settings and profile are sheets.
 - [ ] Test a fresh install, sign-out, expired credentials and a signed-out deep link. Sign in and Sign up come first without a flash of product content, landing page, guest preview or tabs. A valid session goes straight into the app.
 - [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max; answers save to the account and show up on every platform.
+- [ ] Create account opens a popup with the actual terms of service and privacy statement, a scroll to bottom button, then Agree; the account is made after they agree.
 - [ ] Named character present; app icon is the mascot with no added background.
 - [ ] Chat bar quiet but polished: easy to read, smooth, and like the website's; messages consistent and unsquished; links open the exact item.
+- [ ] Chat choices are answers the person can pick or type, and the pick becomes their reply; no loose row of buttons that reads like text.
 - [ ] Every tap has instant visual (and haptic) feedback; loading shows checkmarked steps once.
 - [ ] One primary action per screen; no unneeded options.
 - [ ] Images correctly sized, accurate, realistic; nothing repeated in feeds/recommendations.

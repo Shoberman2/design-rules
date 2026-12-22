@@ -53,6 +53,7 @@ Never ship any of these. Check for them before calling anything done.
 - **Emoji** as design or in UI copy.
 - **Gimmick motion:** bounce, typing effects, word-by-word reveals, particles, marquees, custom cursors, 3D tilt, magnetic buttons. One exception: a single showcase object Spencer asks for, like the SparkTech membership card (see 4a), may lean toward the pointer.
 - **Features that do nothing for the user.** Every control, card, setting, badge and toggle must change something the user can see and cares about. If removing it would change nothing for them, it does not ship. Internal plumbing (analytics consent, feature flags, sync status, debug state) is never presented as a feature. Before adding any UI, state in one line what the user gets from it; if that line is about us, not them, cut it.
+- **Pages that do nothing** (Spencer, 2026-12-20: "Page in the footer doesn't really do anything at all."). A page, section, tab or footer link ships only if it does something for the visitor. If it doesn't, leave it out.
 - **Orphaned controls.** When the surface that gave a control its meaning is removed, remove the control and its code in the same change. Removing a popup means removing the setting that only existed because of the popup. Search for what depended on it before calling the removal done.
 - **Fake content:** invented stats, testimonials, logos, user counts, placeholder grey bars, generic AI maps or illustrations, "Acme Corp" examples.
 - **Em dashes** (`—`) anywhere in copy. Use a comma, colon, period or middle dot `·`.
@@ -139,7 +140,7 @@ The landing page is **marketing only**: it explains the product and gets people 
 3. **Statement sections:** one idea each, alternating text and visual. Short centered H2, one or two short lines, then a visual that explains (section 8). Each section ends in a clear next step.
 4. **Proof** only if it is real.
 5. **FAQ: always a dropdown** (Spencer, 2026-11-21: "it should always be like that"). One question per row, closed by default, opening to its answer. Use native `<details>`/`<summary>` so it works without JavaScript and with a keyboard, and the answers stay in the HTML for search. Rows are separated by space (a quiet fill per row is fine), never lines. An accent plus at the row's end turns into a minus when open. Add FAQPage structured data.
-6. **Closing CTA band:** one strong statement + the primary pill, centered. The one dark band, if used, usually lives here.
+6. **Closing CTA band, never blank** (Spencer, 2026-12-19: "A blank CTA like this does not look good."): one strong statement + the primary pill, centered. It never sits on a blank white block. Put the brand's signature hero background behind it (see 5d), or give it another design that makes it stand out. The one dark band, if used, usually lives here.
 7. **Footer** (see 5b).
 
 Marketing rules:
@@ -163,12 +164,12 @@ Marketing rules:
 Every site gets a full, real footer, not a single copyright line.
 
 - **No CTA button and no tagline in the footer** (Spencer, 2026-11-21: "Don't put a CTA in the footer"). The closing band above it carries the call to action.
-- 4–5 link columns with plain 16px headings, grouped by intent, e.g. **Product** (Features, Pricing, How it works, Changelog), **Company** (About, Careers, Contact, Press), **Resources** (FAQ, Help center, Blog/Guides). The group of columns is centered under the page.
+- 4–5 link columns when there are enough useful pages to fill them, fewer when there aren't. Fewer footer links beat filler pages. Plain 16px headings, grouped by intent, e.g. **Product** (Features, Pricing, How it works, Changelog), **Company** (About, Careers, Contact, Press), **Resources** (FAQ, Help center, Blog/Guides). The group of columns is centered under the page.
 - **Legal is its own column** (Privacy, Terms, Sitemap, plus Cookies or Security when they exist), never a loose row of links at the bottom, where it looks out of place.
 - Every page on the site appears in the footer.
 - Bottom: the logo (the favicon mark, no background) beside "© year Legal Entity Name", centered, nothing else. Social accounts go in the Contact column as plain links; don't print raw emails unless the project says to.
 - Columns are separated by space, never lines. Generous padding top and bottom. Same tokens as the page; may sit on `--surface-dim` or be the one dark band.
-- **Every footer link goes to a real, built page.** Never `#`, never a dead link. If a linked page doesn't exist, create it in the same theme: same nav, same footer, same type and spacing, real content (legal pages get real reasonable policy text marked for review; About/Contact get honest copy, no invented team or stats). If a page truly shouldn't exist yet, drop the link instead.
+- **Every footer link goes to a real, built page.** Never `#`, never a dead link. If a linked page doesn't exist, create it in the same theme: same nav, same footer, same type and spacing, real content (legal pages get real reasonable policy text marked for review; About/Contact get honest copy, no invented team or stats). If a page would do nothing for the visitor, or truly shouldn't exist yet, drop the link instead.
 - Mobile: columns stack into a 2-column grid, then 1; links stay 44px tappable.
 
 ### 5c. Calls to action: always
@@ -180,7 +181,7 @@ Every site gets a full, real footer, not a single copyright line.
 
 ### 5d. Signature hero background
 
-Each brand owns one recognizable hero image or video (UTern's mountain, BallotWatch's Capitol, Leed's opening doors, oasisVRX's venue footage). It sits behind the hero (and optionally the closing CTA band), with a soft scrim so centered white or ink text stays AA-readable. Everything else on the page stays white. Inside the logged-in app, backgrounds stay plain white unless the project says otherwise.
+Each brand owns one recognizable hero image or video (UTern's mountain, BallotWatch's Capitol, Leed's opening doors, oasisVRX's venue footage). It sits behind the hero, and behind the closing CTA band unless that band has another design that makes it stand out, with a soft scrim so centered white or ink text stays AA-readable. Everything else on the page stays white. Inside the logged-in app, backgrounds stay plain white unless the project says otherwise.
 
 ## 5e. Standard screens
 
@@ -192,6 +193,7 @@ Two screens look the same in every product. Build them this way unless the proje
 - "Continue with Google" (and Apple when the product has it) first, as a soft-filled pill. Follow directly with the labeled email fields. Skip the caption and divider.
 - Each field has a small label above it, a soft fill (`--surface-dim`), no border, 16px radius, at least 52px tall, and a focus ring in the accent.
 - One primary pill with words only ("Sign in", "Create account"). Use direct links such as "Forgot password?", "Sign up" and "Sign in".
+- **Agree to the terms at sign-up** (Spencer, 2026-12-17: "Actually show it, have them click a scroll to bottom button and then agree."). Pressing "Create account" opens a popup with the actual terms of service and privacy statement, a scroll to bottom button, then Agree. The account is made after they agree.
 
 **An opportunity, listing or item ("Facts First", 2026-11-07).** The same layout for every type (internship, part time, new grad, fellowship, research, a product, a place):
 - Header: logo, title, the company or owner, then share and close.
@@ -293,17 +295,19 @@ The logged-in app, every interior page and the landing page share the same token
 - **"Less AI" means strip the tells in section 1 inside the current design**, not invent a new identity. Ask what specifically feels off if unclear.
 - **New designs and redesigns: show options first.** Make 2–3 distinct options as a preview (HTML mockup or dev server), open it for Spencer, and implement only the one Spencer picks. Small tweaks get applied directly, then shown.
 - Don't propose full redesigns unprompted; they usually get reverted.
+- **Check the rules before showing** (Spencer, 2026-12-20: "it is not following the design rules at all"). Run the full checklist in section 12 on every option, mockup and preview before Spencer sees it, not only on finished pages. Fix what fails first.
 - **Check before showing.** Screenshot every changed page at 390px and 1440px and fix overlap, crowding, off-center elements, skew, items too close to edges, and unrealistic device frames before reporting done. Then open it for Spencer.
 - New project: finish **§0 Sector research first** (findings saved with source URLs), then write a short `DESIGN.md` derived from this file (fonts, the one accent, ground color, signature hero background, assistant mascot, and the adopt/avoid notes from research) plus one theme file, and log rejected ideas there so they don't return.
 - Ship with accessibility: AA contrast, 44px tap targets, visible focus ring, reduced motion.
 
 ## 12. Pre-ship checklist
 
-Run this on every page before saying done:
+Run this on every option, mockup and preview before Spencer sees it, and on every page before saying done:
 
 - [ ] A first-time visitor can identify the next action and complete it without a walkthrough.
 - [ ] New site: sector research done (4–6 verified leaders, findings path, adopt/avoid); no cloned competitor UI or invented rankings. Other firms' or companies' rankings and credentials are research inputs only and are never presented as the client's own. Proof or recognition sections are left out entirely until there is real, attributable proof.
 - [ ] Every control on the page does something the user can see and cares about; nothing left over from a removed feature.
+- [ ] Every page, section, tab and footer link does something for the visitor; no filler pages.
 - [ ] Pills are limited: only buttons and the one pick-one control; no pill per list row, no option chips, no state or count pills.
 - [ ] Zero items from the section 1 ban list (search for `01`, `—`, `→`, `<hr`, `border-top`, `border-bottom`, `<em`, `italic`, purple hues, emoji).
 - [ ] Every sentence adds information beyond what the controls, labels and layout already show.
@@ -317,6 +321,7 @@ Run this on every page before saying done:
 - [ ] Sticky full-width nav with plain-word links, active state, Sign in + Sign up top right, and a working mobile menu.
 - [ ] Landing page shows no signed-in state; deep or audience content lives on its own pages.
 - [ ] CTA in the nav, the hero and a closing band; every interior page ends with one; all CTAs work and don't change after load.
+- [ ] The closing CTA band is not a blank white block: it has the signature hero background or another design that makes it stand out.
 - [ ] Full multi-column footer, centered, with Legal as its own column, no CTA button, and only the logo with © at the bottom; every footer link opens a real, themed page (no `#`, no 404s).
 - [ ] Every FAQ is a dropdown (`<details>`), separated by space, with FAQPage structured data.
 - [ ] Logo, accent and buttons are the favicon's exact color.
