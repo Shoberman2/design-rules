@@ -280,6 +280,8 @@ Spencer, on SparkTech client previews: "I want unique designs like this for all 
 - **Every site has a live assistant in the bottom-right corner:** the product's mascot or logo as a small round face (about 56px), nothing else. No label text like "Ask me anything", no tooltip clutter.
   - On the marketing site it is a **live question helper**: clicking it opens a small, clean chat panel that answers visitors' questions about what the product is, how it works, pricing and how to get started, grounded in the site's own content (never invents features or numbers). It should steer toward the primary CTA when relevant.
   - Inside the app it is the product's assistant (Birdee, Sherlock, Pip, etc.).
+  - **It starts closed** (Spencer, 2026-12-24: "add a circular bot icon on the bottom right, like we did on most of our platforms. That actually should be a design rule."). Only the round bot shows until the person presses it. Never a panel that is already open, and never one at the top right.
+  - In a product that runs agents, jobs or threads, it is the **master bot**: the person talks to it, and it controls the threads from there.
   - The panel follows this standard: white, same font, pill send button, 16px text, opens and closes smoothly, works on mobile, keyboard accessible, closes on Escape.
   - If the project has no AI backend yet, wire it to a real LLM endpoint (prefer the Vercel AI Gateway) with the site's content as context. Don't ship a fake canned-answer widget.
 
@@ -330,7 +332,7 @@ Run this on every option, mockup and preview before Spencer sees it, and on ever
 - [ ] Client redesign or mockup (8b): the business's own photos and videos are kept and upgraded; the page does not look bare and looks clearly better than the original; no invented photos of the business, staff or work; every image loads; at least 20px side padding on mobile; real services, hours, phone and address are kept. Flag the brief if there are under about 4 usable photos.
 - [ ] Client preview or redesign (8c): the business itself was researched first, and the design is its own concept, not a shared template.
 - [ ] Logos, favicon and mascot have no background or padding.
-- [ ] Bottom-right assistant is a round face only and actually answers questions about the product.
+- [ ] Bottom-right assistant is a round face only, closed until it is pressed, and actually answers questions about the product. No chat panel at the top right.
 - [ ] Loading states appear instantly, show checkmarked steps, appear once.
 - [ ] Each key concept or feature has a high-quality animation that shows it working (on scroll or tap, no loops), with a still version under reduced motion.
 - [ ] App pages match the landing page's tokens, fonts and buttons; every other version of the product (desktop app, Unqork build, mirror site) matches the website screen for screen.

@@ -43,7 +43,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 - **Every app has a named character** with a real personality (Birdee, Pip, Budzy, Sherlock), drawn as the brand's own mascot. Never an orb, blob, generic sparkle, or a photo-real person.
 - Small personality moments are welcome and on-brand (Budzy's replies drifting off as smoke). One or two, not everywhere.
 - **The app icon is the mascot**, transparent and tightly cropped in the source art, no added frame or colored square beyond what the platform requires.
-- In web apps and dashboards, the character sits bottom-right as a small round face (see web rules).
+- In web apps and dashboards, the character sits bottom-right as a small round face (see web rules). It starts closed: pressing it opens the chat, and nothing opens it for the person (Spencer, 2026-12-24). Where the app shows agents, jobs or threads, this one bot controls them; there is no second chat panel, and none at the top right.
 
 ## 4. Chat UI
 
