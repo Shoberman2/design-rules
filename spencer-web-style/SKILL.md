@@ -214,7 +214,21 @@ Spencer, 2026-12-27, on aitokenmaxxing: "The nav at the top is still there for s
 - **Signing in goes straight to the portal, and so does opening the site's address while signed in.** The landing page is for people who are not signed in.
 - **Getting around the portal:** a slim rail on the left of a computer and a tab bar at the bottom of a phone, with 3 to 5 plain-word places. No bar across the top.
 - **The profile picture is at the top right.** Pressing it opens a panel right under it (a sheet from the bottom on a phone) with the person's profile info first, then everything about their account: edit profile, invites, team, connected devices, appearance, settings, help and sign out. Account options live here, not scattered over pages.
-- **Check it before showing:** sign in, open every portal page, reload it, and look for the website's nav or footer at 390px and 1440px.
+- **The nav fits** (Spencer, 2026-12-27: "make sure the nav fits"). At every width from 320px up, on a short window, with long names and with larger text, each place in the website's nav, the rail and the tab bar is whole: one line, nothing cut off, wrapped, overlapping or squeezed. A long team name shortens with "…". Page content, headings and the last button on a page never sit under the rail, the tab bar or the profile picture.
+- **Links from the portal stay in the portal.** Help, privacy and terms open inside it for a signed-in person, so no link drops them back under the website's nav.
+- **Check it before showing:** sign in, open every portal page, reload it, and look for the website's nav or footer, and for anything that doesn't fit, at 320px, 390px, 768px, 1024px and 1440px.
+
+### 5g. Stats, ranks and friends
+
+Spencer, 2026-12-27, on aitokenmaxxing: "The stats, we need to make clearer to see. Everything below 'Only You' could be way clearer. It is kind of ambiguous." This holds wherever a product shows someone their numbers or other people.
+
+- **One big number first**, with what it counts and over what time in the same breath ("7.4B tokens in the last 7 days"). The rest follow in order of what people ask next.
+- **Every number says what it is in plain words.** No internal terms, no bare percentages, no list of loose facts. If a term needs explaining, explain it in one line right there.
+- **One time switch for the whole page**, so two numbers never quietly cover different days. A number that ignores the switch says so.
+- **A chart has a title that says what it shows, named days, and its values.** A comparison between things is a bar per row with the name, the share and the amount.
+- **Say once who can see it** ("Only you can see this page"), and link to what others see. Never repeat it per block.
+- **Ranks always show people.** Open on a time that has people in it. If nobody is in the one picked, show the next one that has people, and say so. Show the person's own place and how far the next person is, let them switch between everyone and friends, list friends who haven't started yet, and offer a retry when loading fails.
+- **Invite, then who to follow.** "Bring Your Friends" (invite friends, invite a team) comes first and people to follow come right below it. When there is no one left to follow, say that instead of leaving the space empty.
 
 ## 6. Copy
 
@@ -334,6 +348,8 @@ Run this on every option, mockup and preview before Spencer sees it, and on ever
 - [ ] All buttons are word-only pills from one component; one primary per screen.
 - [ ] Sticky full-width nav with plain-word links, active state, Sign in + Sign up top right, and a working mobile menu.
 - [ ] Signed in, no screen shows the website's nav or footer, not even for a moment while loading; opening the site's address goes to the portal; the profile picture at the top right opens the account panel (5f).
+- [ ] The website's nav, the rail and the tab bar fit whole at 320px, 390px, 768px, 1024px and 1440px, on a short window, with long names and with larger text; no page content sits under them or under the profile picture (5f).
+- [ ] Stats: one big number first, every number says what it counts and over what time, one time switch for the page, ranks open on a time that has people, and people to follow sit right below the invite (5g).
 - [ ] Landing page shows no signed-in state; deep or audience content lives on its own pages.
 - [ ] CTA in the nav, the hero and a closing band; every interior page ends with one; all CTAs work and don't change after load.
 - [ ] The closing CTA band is not a blank white block: it has the signature hero background or another design that makes it stand out.

@@ -28,7 +28,8 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 - **Never state the obvious** (Spencer, 2026-12-21). Let the controls and labels do their job. For example, go straight from sign-in providers to the email field. Keep accessibility labels, requirements, disclosures and useful recovery steps.
 - **Sign in or sign up first** (Spencer, 2026-12-21). The public website can have a landing page. The app never does. On a signed-out launch, show the actual authentication form with both sign-in and sign-up available immediately. Keep onboarding, previews, sample data, navigation and product screens behind authentication. No guest or skip path. This applies to native and web apps.
 - Restore a valid session directly into the product. While checking a saved session, keep product content hidden. If the check fails offline, offer retry or sign-in. Sign-out and expired sessions return to authentication. A deep link must pass the same check before showing its destination.
-- **Signed in is its own portal, on every platform** (Spencer, 2026-12-27: "I shouldn't see the nav anymore ... That shouldn't happen on any platform either."). The website's nav and footer never appear on a signed-in screen. The profile picture at the top right opens a panel with the person's profile info, settings and every account option. Full rule: web 5f.
+- **Signed in is its own portal, on every platform** (Spencer, 2026-12-27: "I shouldn't see the nav anymore ... That shouldn't happen on any platform either."). The website's nav and footer never appear on a signed-in screen. The profile picture at the top right opens a panel with the person's profile info, settings and every account option. The rail or tab bar fits whole on the smallest screen, with long names and larger text, and never covers the page's last button. Full rule: web 5f.
+- **Stats, ranks and friends** (Spencer, 2026-12-27: "The stats, we need to make clearer to see"). One big number first, plain words for every number, one time switch, ranks that always show people, and who to follow right below the invite. Full rule: web 5g.
 - **App-native feel, website brand.** Same colors, font, mascot and voice as the website, but native patterns: sheets, tab bars, swipe gestures, pull to refresh, haptics, system share sheet. It should not look like the website squeezed onto a phone.
 
 ## 2. Onboarding and sign-up
@@ -128,7 +129,8 @@ All of the spencer-web-style checklist that applies, plus:
 - [ ] The first screen works without an example. A person can answer, correct a mistake and continue without instructions.
 - [ ] Remove any line that simply narrates the screen. Check both sign-in and sign-up forms for redundant captions.
 - [ ] Fewest screens; every tab/page clearly useful; nav choice (chat-only vs tabs) justified by the concept.
-- [ ] Signed in, no screen shows the website's nav or footer; the profile picture at the top right opens the account panel (web 5f).
+- [ ] Signed in, no screen shows the website's nav or footer; the profile picture at the top right opens the account panel; the rail or tab bar fits at every size (web 5f).
+- [ ] Stats, ranks and friends follow web 5g.
 - [ ] Settings and profile are sheets.
 - [ ] Test a fresh install, sign-out, expired credentials and a signed-out deep link. Sign in and Sign up come first without a flash of product content, landing page, guest preview or tabs. A valid session goes straight into the app.
 - [ ] Sign-up is minimal; onboarding is a one-question-at-a-time chat, 5 steps max; answers save to the account and show up on every platform.
