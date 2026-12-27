@@ -53,6 +53,7 @@ Never ship any of these. Check for them before calling anything done.
 - **Emoji** as design or in UI copy.
 - **Gimmick motion:** bounce, typing effects, word-by-word reveals, particles, marquees, custom cursors, 3D tilt, magnetic buttons. One exception: a single showcase object Spencer asks for, like the SparkTech membership card (see 4a), may lean toward the pointer.
 - **Features that do nothing for the user.** Every control, card, setting, badge and toggle must change something the user can see and cares about. If removing it would change nothing for them, it does not ship. Internal plumbing (analytics consent, feature flags, sync status, debug state) is never presented as a feature. Before adding any UI, state in one line what the user gets from it; if that line is about us, not them, cut it.
+- **The marketing nav or footer on a signed-in screen** (Spencer, 2026-12-27: "I shouldn't see the nav anymore"). See 5f.
 - **Pages that do nothing** (Spencer, 2026-12-20: "Page in the footer doesn't really do anything at all."). A page, section, tab or footer link ships only if it does something for the visitor. If it doesn't, leave it out.
 - **Orphaned controls.** When the surface that gave a control its meaning is removed, remove the control and its code in the same change. Removing a popup means removing the setting that only existed because of the popup. Search for what depended on it before calling the removal done.
 - **Fake content:** invented stats, testimonials, logos, user counts, placeholder grey bars, generic AI maps or illustrations, "Acme Corp" examples.
@@ -204,6 +205,17 @@ Two screens look the same in every product. Build them this way unless the proje
 - Apply (primary pill) and Ask the assistant (secondary pill) stay pinned at the bottom.
 - In lists, one row per item: title, then "Company · Where · When · Pay".
 
+### 5f. Signed in is its own portal
+
+Spencer, 2026-12-27, on aitokenmaxxing: "The nav at the top is still there for some reason, even when I sign in. That's not how it's supposed to work. It's supposed to be a separate portal for the user to actually sign in. I shouldn't see the nav anymore, and that's something that should be in the design rules. ... That shouldn't happen on any platform either." This holds for every product, on the website, in web apps, on phones and on the desktop.
+
+- **Two layouts, never one with switches.** The website has the nav (5a) and footer (5b). The portal has neither, and no "How it works", "Pricing" or "For developers" links. Build them as separate layouts in code, chosen on the server, so the website's nav never flashes before the portal appears.
+- **Every signed-in screen is in the portal**, also the ones visitors can open (a shared post, a public profile, a feed). A visitor sees them inside the website, a signed-in person inside the portal.
+- **Signing in goes straight to the portal, and so does opening the site's address while signed in.** The landing page is for people who are not signed in.
+- **Getting around the portal:** a slim rail on the left of a computer and a tab bar at the bottom of a phone, with 3 to 5 plain-word places. No bar across the top.
+- **The profile picture is at the top right.** Pressing it opens a panel right under it (a sheet from the bottom on a phone) with the person's profile info first, then everything about their account: edit profile, invites, team, connected devices, appearance, settings, help and sign out. Account options live here, not scattered over pages.
+- **Check it before showing:** sign in, open every portal page, reload it, and look for the website's nav or footer at 390px and 1440px.
+
 ## 6. Copy
 
 - Fewest words possible. If a word doesn't add value, cut it. Headlines under ~8 words, supporting lines one sentence.
@@ -321,6 +333,7 @@ Run this on every option, mockup and preview before Spencer sees it, and on ever
 - [ ] Hero, statements and CTA groups centered; body left-aligned.
 - [ ] All buttons are word-only pills from one component; one primary per screen.
 - [ ] Sticky full-width nav with plain-word links, active state, Sign in + Sign up top right, and a working mobile menu.
+- [ ] Signed in, no screen shows the website's nav or footer, not even for a moment while loading; opening the site's address goes to the portal; the profile picture at the top right opens the account panel (5f).
 - [ ] Landing page shows no signed-in state; deep or audience content lives on its own pages.
 - [ ] CTA in the nav, the hero and a closing band; every interior page ends with one; all CTAs work and don't change after load.
 - [ ] The closing CTA band is not a blank white block: it has the signature hero background or another design that makes it stand out.
