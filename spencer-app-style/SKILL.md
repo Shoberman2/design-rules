@@ -67,6 +67,7 @@ Quality bar, in Spencer's words: *"like Triumph or any other app that's been des
 ## 6. Screens and content
 
 - **One clear primary action per screen.** Remove every option that isn't needed (an extra "Symptoms" button, a voice button, "Skip this step").
+- **Not everything at once** (Spencer, 2026-12-27: "there's still way too much going on here"). When a screen feels overwhelming, show what matters now. Let people open the remaining details when needed.
 - **Images at the right size and accurate.** Thumbnails sized so several fit on screen, never oversized. Images must actually show the thing (the right product, the right style), with no text baked into images and no zooming in on the wrong detail. As realistic as possible.
 - **Never show the same thing twice:** no repeated items in a feed or recommendations, and vary formats (openStudy questions mix concepts, not always fill-in-the-blank).
 - **Feeds look like real posts** in one standard format (who, what, the item, the reaction). When the feed is empty, show clearly labeled preview posts, never fake ones presented as real.
@@ -140,6 +141,7 @@ All of the spencer-web-style checklist that applies, plus:
 - [ ] Chat choices are answers the person can pick or type, and the pick becomes their reply; no loose row of buttons that reads like text.
 - [ ] Every tap has instant visual (and haptic) feedback; loading shows checkmarked steps once.
 - [ ] One primary action per screen; no unneeded options.
+- [ ] No screen feels overwhelming: it shows what matters now, and the remaining details open when needed.
 - [ ] Images correctly sized, accurate, realistic; nothing repeated in feeds/recommendations.
 - [ ] Gamification choice recorded in DESIGN.md and followed.
 - [ ] Opens light (white) even on a device in dark mode; dark mode designed, offered in settings, and checked on every screen.

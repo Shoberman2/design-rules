@@ -121,6 +121,7 @@ body { font-size: 17px; line-height: 1.6; color: var(--ink-2); }
 - Radius: inputs 12px, cards and media frames 16–24px, sheets/modals 24px, big hero media 28–40px.
 - Shadows: soft and rare. `0 1px 2px rgba(20,20,15,.04), 0 12px 32px rgba(20,20,15,.06)`.
 - Space is the separator. Section padding `clamp(96px, 12vw, 160px)`. Gaps between items 24–48px. 4px base grid. Never crowded, never touching the bottom edge of a section or viewport.
+- **Easy to tell apart** (Spencer, 2026-12-27: "They're kind of clustered around each other, which isn't really easy to see."). When several things appear together, make each easy to tell apart at a glance.
 - Content width 1180px max, gutter `clamp(20px, 5vw, 56px)`. Reading columns 680–760px.
 - Icons: Lucide outline, small, only when they carry meaning (never inside buttons).
 
@@ -357,6 +358,7 @@ Run this on every option, mockup and preview before Spencer sees it, and on ever
 - [ ] Every FAQ is a dropdown (`<details>`), separated by space, with FAQPage structured data.
 - [ ] Logo, accent and buttons are the favicon's exact color.
 - [ ] Sections separated by space, not lines or boxes.
+- [ ] Things that appear together are easy to tell apart at a glance.
 - [ ] Every visual is real, explains something, and device frames look real.
 - [ ] Client redesign or mockup (8b): the business's own photos and videos are kept and upgraded; the page does not look bare and looks clearly better than the original; no invented photos of the business, staff or work; every image loads; at least 20px side padding on mobile; real services, hours, phone and address are kept. Flag the brief if there are under about 4 usable photos.
 - [ ] Client preview or redesign (8c): the business itself was researched first, and the design is its own concept, not a shared template.
